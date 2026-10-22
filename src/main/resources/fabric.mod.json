@@ -1,13 +1,10 @@
 {
   "schemaVersion": 1,
-
   "id": "chathistory",
   "version": "${version}",
   "environment": "server",
-
   "name": "Server Chat History",
   "description": "Sends the chat history to players on join.",
-
   "authors": [
     {
       "name": "thegiggitybyte",
@@ -23,28 +20,25 @@
       }
     }
   ],
-
   "contact": {
-    "homepage": "https://discord.gg/UPKuVWgU4G",
-    "discord": "https://discord.gg/UPKuVWgU4G",
-    "sources": "https://github.com/Giggitybyte/ServerChatHistory",
-    "issues": "https://github.com/Giggitybyte/ServerChatHistory/issues"
+    "sources": "https://github.com/imaron85/ServerChatHistory"
   },
-
-  "license": "MPL 2.0",
+  "license": "MPL-2.0",
   "icon": "assets/chathistory/icon.png",
-
   "entrypoints": {
     "server": [
       "me.thegiggitybyte.chathistory.ChatHistory"
     ]
   },
-
   "mixins": [
     "chathistory.mixins.json"
   ],
   "depends": {
-    "fabricloader": ">=0.17.3",
-    "minecraft": ">=1.21.10"
-  }
+    "fabricloader": ">=0.19.3",
+    "minecraft": "~26.3",
+    "java": ">=25"
+  },
+  "contributors": [
+    "imaron85 (unofficial Minecraft 26.3 port)"
+  ]
 }
