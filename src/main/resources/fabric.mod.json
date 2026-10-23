@@ -4,7 +4,7 @@
   "version": "${version}",
   "environment": "server",
   "name": "Server Chat History",
-  "description": "Sends the chat history to players on join.",
+  "description": "Sends the chat history to players on join. Unofficial Minecraft 26.3 build by imaron85, not made or supported by thegiggitybyte (Giggitybyte). Report problems at https://github.com/imaron85/ServerChatHistory/issues.",
   "authors": [
     {
       "name": "thegiggitybyte",
@@ -21,7 +21,8 @@
     }
   ],
   "contact": {
-    "sources": "https://github.com/imaron85/ServerChatHistory"
+    "sources": "https://github.com/imaron85/ServerChatHistory",
+    "issues": "https://github.com/imaron85/ServerChatHistory/issues"
   },
   "license": "MPL-2.0",
   "icon": "assets/chathistory/icon.png",
